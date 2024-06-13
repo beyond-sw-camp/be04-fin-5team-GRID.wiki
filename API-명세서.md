@@ -4,7 +4,7 @@ API 명세서를 작성하여 팀원들이 서로의 담당 기능을 쉽게 참
 이를 통해 협업이 원활해졌으며, 개발 및 유지보수 과정에서 효율성 향상을 목표했습니다.
 ```
 
-### API 명세서
+#### API 명세서
 <a href="https://ambiguous-birth-7ff.notion.site/Grid-api-b1d410e771d148ae9b99b035a446663d" target="_blank">
 <img src="https://img.shields.io/badge/API 명세서-3448C5.svg?style=flat-square&logo=notion&logoColor=white"/>
 </a>
