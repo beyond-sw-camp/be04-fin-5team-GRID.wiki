@@ -7,7 +7,7 @@
 로컬 환경에서 테스트 시에도 데이터베이스 구조를 동기화함으로써 통합 시 데이터베이스 불일치로 인해 발생할 수 있는 문제들을 최소화하고자 하였습니다.
 ```
 
-### DB Modeling 
+#### DB Modeling 
 
 **1. 논리 모델링** <br>
 
@@ -48,7 +48,7 @@
 ![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/108782390/da695240-4049-4595-8c64-755b18be2f1d)
 
 
-### DDL / DML 정리 
+#### DDL / DML 정리 
 
 <a href="https://ambiguous-birth-7ff.notion.site/DDL-a17948ffba74408187a8f31f7983b220?pvs=4" target="_blank">
 <img src="https://img.shields.io/badge/DDL 정리-41AD48.svg?style=flat-square&logo=notion&logoColor=white"/>
