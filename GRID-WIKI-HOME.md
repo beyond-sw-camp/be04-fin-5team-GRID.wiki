@@ -38,9 +38,9 @@
 <img src="https://img.shields.io/badge/프로젝트 소개-004088.svg?style=flat-square&logo=GitHub&logoColor=white"/>
 </a>
 
-
-### 산출물
-
+<a href="https://github.com/beyond-sw-camp/be04-fin-5team-GRID/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9D%BC%EC%A0%95-%EB%B0%8F-%EC%82%B0%EC%B6%9C%EB%AC%BC" target="_blank">
+<img src="https://img.shields.io/badge/일정 및 산출물-008FC7.svg?style=flat-square&logo=GitHub&logoColor=white"/>
+</a>
 
 ### Database
 
