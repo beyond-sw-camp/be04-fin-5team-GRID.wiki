@@ -86,6 +86,10 @@
 <img src="https://img.shields.io/badge/통합 테스트-088A85.svg?style=flat-square&logo=GitHub&logoColor=white"/>
 </a>
  
+### After Project
+<a href="https://github.com/beyond-sw-camp/be04-fin-5team-GRID/wiki/%EA%B3%A0%EB%8F%84%ED%99%94" target="_blank">
+<img src="https://img.shields.io/badge/고도화-003545.svg?style=flat-square&logo=GitHub&logoColor=white"/>
+</a>
 
 
 
