@@ -16,10 +16,10 @@ API 명세서를 작성하여 팀원들이 서로의 담당 기능을 쉽게 참
 ![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/108782390/152aeebb-e24b-4d78-b9de-d216a60468c2)
 
 -**Review**
-![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/108782390/c983540e-e0a0-4c6e-a2d6-7ea52ade8799)
+![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/115036933/9a2874aa-0825-44f3-ad27-e4290c66648b)
 
 -**Department**
-![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/108782390/1a823742-015a-4dc7-a21e-a6df519ca53c)
+![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/115036933/9783eff8-6f61-46a9-8b87-ef1356140027)
 
 -**Approval**
 ![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/108782390/43a7b168-9101-4af0-8517-b1bb5839d016)
@@ -28,7 +28,7 @@ API 명세서를 작성하여 팀원들이 서로의 담당 기능을 쉽게 참
 ![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/108782390/318e8ecd-b700-4e91-a563-9fc7077dd1c0)
 
 -**Team**
-![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/108782390/1ba7e46c-7db8-41ef-ad80-74530f71929f)
+![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/115036933/7510df70-c5ab-4d4a-8ccd-d2a0d260cfd6)
 
 -**Ad Time**
 ![image](https://github.com/beyond-sw-camp/be04-fin-5team-GRID/assets/108782390/a5708c47-0bf2-4c51-b914-6830b70690f1)
